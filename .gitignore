@@ -475,3 +475,6 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+.dotnet/
+dotnet-install.sh
+release/
